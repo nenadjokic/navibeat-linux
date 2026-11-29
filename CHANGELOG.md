@@ -3,6 +3,16 @@
 Every release attaches a fresh AppImage. Newest first. Each version's full note is on its
 [release page](../../releases).
 
+## 1.0.92
+
+- **Audio Path:** click the format pill under the song to see each stage the audio goes through, from the file to the output. Right click switches the pill between Detailed and Simple.
+- **Your play count without Last.fm:** the YOU count next to the listeners can come from Navidrome's own plays, with or without Last.fm.
+- **Setup wizard:** a new step, "Load your listening history from", before the finale.
+- **Made for You** shelves use the server's plays when this computer has none yet, and On This Day looks back ten years.
+- Scrolling over a volume control shows a percentage bar, and Repeat is restored on launch.
+- Genre and tag tiles show their cover; a composer with no albums of their own plays their Songs list; a navibeat:// link that names a saved server switches to it first.
+- Pinned album tags travel in the settings backup, accented names sort under their letter in the A-Z rail, and each cover frees its native memory once drawn.
+
 ## 1.0.91
 
 - **Pinned tags browse like Genres:** a pinned Navidrome album tag shows its values as Genre tiles, with a filter and a Most Albums / Alphabetical sort, and a value opens a page like a genre's, with albums, artists, songs and Shuffle.
