@@ -3,6 +3,12 @@
 Every release attaches a fresh AppImage. Newest first. Each version's full note is on its
 [release page](../../releases).
 
+## 1.0.93
+
+- **What's New after an update:** from the next update on, the What's New window opens by itself the first time the new version starts. A switch in About, under What's New & Tips, turns it off.
+- **Settings:** the row options (Animate artwork, Show download button on rows, Show favorite button on rows, Compact song rows, Show composers, Song menu, Show star ratings) are under Appearance, and Show Play Counts is under Artist Display. Search in Settings finds them there.
+- Only answers from your own server move the "Server unreachable" banner, so Last.fm, ListenBrainz or MusicBrainz answering while the server is away no longer makes it flicker.
+
 ## 1.0.92
 
 - **Audio Path:** click the format pill under the song to see each stage the audio goes through, from the file to the output. Right click switches the pill between Detailed and Simple.
