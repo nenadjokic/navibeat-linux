@@ -3,6 +3,18 @@
 Every release attaches a fresh AppImage. Newest first. Each version's full note is on its
 [release page](../../releases).
 
+## 1.0.94
+
+- **Albums: Play Status filter.** All, Played or Not Played, next to Rating and Release Type in the sort and filter menu.
+- **Popular** on an artist page asks by the artist's id on servers that support it (Navidrome 0.65).
+- **Radio** reads a station only a little ahead of playback instead of filling a large buffer first.
+- **iHeartRadio** stations show the song title instead of a line of attributes.
+- **A damaged local file** that ends before it plays says "this file could not be opened", then the next song plays.
+- **Rockbox:** a title that starts with a number, like "7 Rings", keeps it.
+- **Library Doctor:** the music folder row names the computer a network folder lives on.
+- New installs start with Fast lyrics animation.
+- Filtered album lists keep their albums after a failed read, a server address saved with a different spelling is still recognised, and long library walks stop on a server that ignores paging.
+
 ## 1.0.93
 
 - **What's New after an update:** from the next update on, the What's New window opens by itself the first time the new version starts. A switch in About, under What's New & Tips, turns it off.
