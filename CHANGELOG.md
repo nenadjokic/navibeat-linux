@@ -3,6 +3,13 @@
 Every release attaches a fresh AppImage. Newest first. Each version's full note is on its
 [release page](../../releases).
 
+## 1.0.95
+
+- **Headphone buttons:** two or three quick presses of your headphones' play button can skip to the next song or favorite it (Settings, Playback). The same works with a keyboard's play key.
+- **Buffering** is easier to see: a moving band on the progress line, and a small "Buffering" label by the time while Now Playing waits for the stream.
+- **Covers in the panel:** the cover NaviBeat publishes over MPRIS is a `file:///` address, so shells that refused the old form, like noctalia, show it.
+- **Logs:** `NAVIBEAT_VLC_ARGS=-vv` now puts libVLC's own lines in the log, and a song that fails to open logs what the server answered.
+
 ## 1.0.94
 
 - **Albums: Play Status filter.** All, Played or Not Played, next to Rating and Release Type in the sort and filter menu.
