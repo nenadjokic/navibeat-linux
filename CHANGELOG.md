@@ -3,6 +3,14 @@
 Every release attaches a fresh AppImage. Newest first. Each version's full note is on its
 [release page](../../releases).
 
+## 1.0.96
+
+- **Now Playing in Navidrome** shows NaviBeat once per device, also behind a proxy like octo-fiesta.
+- **Settings, Sources:** choose your main listening source (Last.fm, ListenBrainz or your server) and the fallbacks. Listening Stats can read ListenBrainz live.
+- **Setup:** the wizard's listening page is now "Your listening": pick your main source and any others, or skip it.
+- **Home:** the Continue listening card no longer clips its buttons when the title takes two lines.
+- **Artists:** the list picks up newly added artists each time you open it.
+
 ## 1.0.95
 
 - **Headphone buttons:** two or three quick presses of your headphones' play button can skip to the next song or favorite it (Settings, Playback). The same works with a keyboard's play key.
