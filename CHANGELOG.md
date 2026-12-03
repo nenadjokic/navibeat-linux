@@ -3,6 +3,21 @@
 Every release attaches a fresh AppImage. Newest first. Each version's full note is on its
 [release page](../../releases).
 
+## 1.0.97
+
+- **Search in the play queue:** a magnifier in Up Next filters the queue by title, artist and album.
+- **Library search** ignores accents and matches every word in any order.
+- **Skips are counted.** Song info shows them, and automatic mixes play often-skipped songs less.
+- **Equalizer:** search AutoEQ headphones by name in the import sheet, and keep a preset per output.
+- **Downloads:** Download only over Wi-Fi applies to every download, and on a metered connection the queue says it is waiting for unrestricted Wi-Fi. A new Automatic downloads group covers favorites, followed artists and playlists, and an artist tile offers Download New Albums Automatically.
+- **Long tracks** resume where you stopped, from a bookmark on your server, so another device picks up the same spot.
+- **Main and Home address:** a server can have both. NaviBeat uses the home address when it can reach it, pairing tries it when the main one gives no answer, and adding the same server twice offers to merge the two.
+- **Add New Server** can sign in with an API key.
+- A public server address typed without `http://` now uses https.
+- **Year in Review** stays open through January.
+- Deleting a smart playlist asks first.
+- The first search waits a moment for the artist list, so artists show up in the results. Tag pages show every album of the tag in the downloaded-only view, and an artist page lists albums first.
+
 ## 1.0.96
 
 - **Now Playing in Navidrome** shows NaviBeat once per device, also behind a proxy like octo-fiesta.
