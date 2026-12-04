@@ -3,6 +3,16 @@
 Every release attaches a fresh AppImage. Newest first. Each version's full note is on its
 [release page](../../releases).
 
+## 1.0.98
+
+- **Year in Review** comes in three looks (Poster, One Number and Record Sleeve), with top five artists, songs and albums and a cover mosaic. Every page can be saved as a 9:16 or 1:1 PNG: Share writes it to your Pictures folder (or your home folder when there is none) and opens it.
+- **Scrobble from NaviBeat:** a switch under Last.fm and under ListenBrainz sends your plays straight from NaviBeat. It is off by default, and NaviBeat tells you when your server already scrobbles to that service, so you can keep a song from being counted twice.
+- **Less work in the background:** the Continue listening and listeners polls and the connection monitor pause while the window is hidden.
+- **A stuck audio engine** is replaced and the song picks up at the same position, so the window keeps responding.
+- **https streams on openSUSE and similar systems:** the full AppImage, the deb and the rpm find the system certificate bundle when it is not at Debian's path.
+- **Verbose VLC logs** (`NAVIBEAT_VLC_ARGS=-v`) and the terminal client's log mask the login values in stream addresses.
+- A new pairing reaches background tasks at once.
+
 ## 1.0.97
 
 - **Search in the play queue:** a magnifier in Up Next filters the queue by title, artist and album.
