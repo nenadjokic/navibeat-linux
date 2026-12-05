@@ -3,6 +3,17 @@
 Every release attaches a fresh AppImage. Newest first. Each version's full note is on its
 [release page](../../releases).
 
+## 1.0.99
+
+- **Playlists open at once.** A playlist you opened before shows its saved copy right away, and the server's answer replaces it when it differs. Large playlists on slow servers no longer mean a long wait.
+- **Smart playlists are safer.** NaviBeat never reads one playlist twice at the same time, and an empty answer is checked once more before anything acts on it. A smart playlist kept offline no longer loses its downloads when the server answers empty for a moment.
+- **The time over the progress bar** is drawn in full above the bar when you hover it.
+- **Pick up where you are** is a page in the setup wizard, right after Playback. Handing music between your devices checks every 3 seconds only while another NaviBeat is in the Connect list, and every 30 seconds otherwise.
+- **Lyrics for songs with several artists** are found more often: the lookup asks by the first artist's name, then by the name as shown.
+- **Search** keeps its results while you type one more character, shows no Popular row for your own favourites, and hides Share when the server has sharing off.
+- **Crossfade with the equalizer:** a change to the equalizer during a fade now reaches the song that is fading out too.
+- **Drag and drop diagnostics:** every line of `NB_DND_DEBUG=1` carries its time, and `NB_DND_NOGHOST=1` turns off the card that follows the pointer, for testing.
+
 ## 1.0.98
 
 - **Year in Review** comes in three looks (Poster, One Number and Record Sleeve), with top five artists, songs and albums and a cover mosaic. Every page can be saved as a 9:16 or 1:1 PNG: Share writes it to your Pictures folder (or your home folder when there is none) and opens it.
