@@ -3,6 +3,10 @@
 Every release attaches a fresh AppImage. Newest first. Each version's full note is on its
 [release page](../../releases).
 
+## 1.0.100
+
+- **No duplicate playlist changes after a dropped connection.** Creating a playlist, adding or removing songs, creating a share link or a radio station is sent to the server once. When the connection drops before the answer arrives, you see the error instead of NaviBeat sending it again, so a playlist is never made twice and a removal never takes out the wrong song.
+
 ## 1.0.99
 
 - **Playlists open at once.** A playlist you opened before shows its saved copy right away, and the server's answer replaces it when it differs. Large playlists on slow servers no longer mean a long wait.
