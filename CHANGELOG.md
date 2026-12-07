@@ -3,6 +3,12 @@
 Every release attaches a fresh AppImage. Newest first. Each version's full note is on its
 [release page](../../releases).
 
+## 1.0.102
+
+- **Artist pages:** Popular and Your most played now sit right under the artist header. Both are a sideways grid of four-song columns, with arrows when you hover over them. All ten songs show, so there is no Show more.
+- **Settings:** rows, switches and section titles are in sentence case, with new wording where it changed, for example "Similar albums on album detail" and "Theme & accent".
+- **Automatic downloads:** the caption reads "NaviBeat downloads new music from these on its own."
+
 ## 1.0.101
 
 - **Free online sources.** When your server has no biography, the artist page shows the one from Wikipedia, with a link to read more. Missing albums lists official albums you do not have yet, and credits, artist radio from Deezer and chart matching use the same sources. MusicBrainz is asked with one name for the whole app. The switch is in Settings, Artist Display ("Use free online sources"), on by default. Offline Mode pauses them.
