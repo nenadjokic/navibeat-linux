@@ -3,6 +3,23 @@
 Every release attaches a fresh AppImage. Newest first. Each version's full note is on its
 [release page](../../releases).
 
+## 1.0.101
+
+- **Free online sources.** When your server has no biography, the artist page shows the one from Wikipedia, with a link to read more. Missing albums lists official albums you do not have yet, and credits, artist radio from Deezer and chart matching use the same sources. MusicBrainz is asked with one name for the whole app. The switch is in Settings, Artist Display ("Use free online sources"), on by default. Offline Mode pauses them.
+- **A busy source no longer hides a section for days.** When Wikipedia or another source answers "too many requests" or a server error, nothing is stored, and the next visit asks again.
+- **Charts you own** is a new Home shelf: Deezer's chart, matched to songs in your library, with Play. Turn it on in Customize Home.
+- **Setup wizard:** a Downloads page after Pick up where you are, with Download only over Wi-Fi and Automatic downloads.
+- **Per server and user:** Quick Play extras, the Owner choice and Library Doctor's lists are kept for each server address and user.
+- **Library Doctor, Find Cover Online** also asks for the cover of the album's release group when the release itself has none.
+- **Top Songs** plays the artist's most played songs when the server answers with your own favourites.
+- **Playing on another device:** taking control of a device that already plays a radio station shows the station and play/pause in the player bar.
+- **Casting to a UPnP speaker:** after a quick skip, the speaker plays the song the app shows. An older send never lands after a newer one.
+- **Recent searches:** the x is named Remove and its whole box removes the search. The search field's clear button reads Clear search.
+- **Settings:** a click on the Settings row while Settings is open goes back to the Settings hub.
+- **Drag and drop on Wayland with the NVIDIA driver:** no card follows the pointer there, so the window stays smooth after a drop. `NB_DND_GHOST=1` brings it back.
+- **Rockbox, Fix metadata** reads the title tag, so a file named "99 Luftballons" keeps its title and is not read as track 99.
+- **Downloaded covers** show again offline after a server changes how it names covers, and missing covers are topped up on each launch.
+
 ## 1.0.100
 
 - **No duplicate playlist changes after a dropped connection.** Creating a playlist, adding or removing songs, creating a share link or a radio station is sent to the server once. When the connection drops before the answer arrives, you see the error instead of NaviBeat sending it again, so a playlist is never made twice and a removal never takes out the wrong song.
