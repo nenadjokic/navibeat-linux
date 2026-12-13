@@ -3,6 +3,14 @@
 Every release attaches a fresh AppImage. Newest first. Each version's full note is on its
 [release page](../../releases).
 
+## 1.0.106
+
+- **Visualizer:** a full-window music visualizer from the player or the View menu, with presets, favorites, your own imports, automatic preset changes with a blend time, and the song title over the picture. It runs on a bundled Chromium; on a machine without Chromium's libraries NaviBeat still starts and the visualizer says it is not available.
+- **Playback:** keep albums together when shuffling, AutoMix plays (similar songs, same artist, same genre, random), a sleep timer fade, Output level under Preamp, and Music Assistant players in the speaker picker.
+- **Library:** Show as List for Artists, album grids, Favorites and Downloads, a Genres list, Favorite on every queue row, slide to rate, the release barcode in Get Info, and the screen reader follows the playing song.
+- **Terminal client:** marking rows, a row menu, a movable queue with undo, search with Enter, half-page keys, and it reopens where you left it.
+- **Command line:** `--play-artist` takes a name as typed, and commands reach a running NaviBeat over a Unix socket where there is no session bus.
+
 ## 1.0.102
 
 - **Artist pages:** Popular and Your most played now sit right under the artist header. Both are a sideways grid of four-song columns, with arrows when you hover over them. All ten songs show, so there is no Show more.
