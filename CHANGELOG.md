@@ -3,6 +3,11 @@
 Every release attaches a fresh AppImage. Newest first. Each version's full note is on its
 [release page](../../releases).
 
+## 1.0.107
+
+- **Home:** a custom Home row can be filled from a genre instead of a playlist, and a row can show only between two dates each year, for example a Christmas row from 1 December to 6 January. The window may cross New Year.
+- **Library:** Popular on an artist page prefers the studio copy of a song over one from a live release. When Downloaded only is on and nothing is downloaded, Playlists says so and offers Show all playlists. An empty folder page says No playlists.
+
 ## 1.0.106
 
 - **Visualizer:** a full-window music visualizer from the player or the View menu, with presets, favorites, your own imports, automatic preset changes with a blend time, and the song title over the picture. It runs on a bundled Chromium; on a machine without Chromium's libraries NaviBeat still starts and the visualizer says it is not available.
