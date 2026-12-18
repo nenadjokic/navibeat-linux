@@ -3,6 +3,23 @@
 Every release attaches a fresh AppImage. Newest first. Each version's full note is on its
 [release page](../../releases).
 
+## 1.0.110
+
+- **Remember shuffle.** A switch in Settings keeps shuffle on for the next list you play, and Repeat All deals a fresh order when the queue wraps.
+- **Varied shuffle**, under Smooth shuffle: each next song is picked to differ from the last in genre, decade and tempo.
+- **ListenBrainz** is a fourth source in Import Listening History.
+- **Lyrics:** an Extra Large text size, the Second line uses the server's own translation or pronunciation when it has one, and lyrics can run over the visualizer.
+- **Artwork size in grids:** Smaller, Normal or Larger.
+- **Home:** a Smart Playlists row below Your Playlists, Your Playlists picks up a playlist made on another device, and every shelf has paging buttons.
+- **Genres** show their album and song counts, with a Most Albums sort.
+- **Songs sorted by Date Added** covers the whole library, and Get Info shows the Date Added.
+- An admin account can edit other users' playlists.
+- The Music Assistant sign-in is one grouped form.
+- Every library page ends above the Now Playing bar, and the All Songs selection bar sits at the top.
+- The first Play, Next or Previous after launch plays the restored queue straight away.
+- A ListenBrainz import whose page is cut off mid-read ends with an error instead of waiting.
+- A server that refuses the client certificate after the handshake is reported as a certificate refusal.
+
 ## 1.0.107
 
 - **Home:** a custom Home row can be filled from a genre instead of a playlist, and a row can show only between two dates each year, for example a Christmas row from 1 December to 6 January. The window may cross New Year.
