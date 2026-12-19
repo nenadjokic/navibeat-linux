@@ -3,6 +3,10 @@
 Every release attaches a fresh AppImage. Newest first. Each version's full note is on its
 [release page](../../releases).
 
+## 1.0.111
+
+- **Disc covers.** A switch in Settings, next to Show disc number, shows each disc's own cover beside its header on albums with more than one disc, when the server has one. It is off by default, and an album whose server has no disc art keeps the album cover.
+
 ## 1.0.110
 
 - **Remember shuffle.** A switch in Settings keeps shuffle on for the next list you play, and Repeat All deals a fresh order when the queue wraps.
