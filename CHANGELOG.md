@@ -3,6 +3,17 @@
 Every release attaches a fresh AppImage. Newest first. Each version's full note is on its
 [release page](../../releases).
 
+## 1.0.112
+
+- **Shuffle All Playlists.** A button on the Playlists title row plays the songs of every playlist on the page in one shuffled queue, each song once.
+- **Visualizer presets** import from files or from a whole folder, subfolders included, and can be dropped on the preset list or the visualizer window. An "Importing: N of M" bar with Cancel shows the progress, and files that could not be imported are listed afterwards, grouped by reason.
+- **Artist photo:** a click opens it full size.
+- **Mini player:** it can be resized wider by its edge.
+- **Back to the Main Window opens Now Playing**, a new switch in Settings > Appearance, off by default.
+- **Search:** after Ctrl+F, a third Escape takes you back to the section you came from.
+- **Home:** playlist names under Your Playlists wrap to two lines, and the Sonic Mix tiles follow your recent listening.
+- The mini player's Shuffle button tells a screen reader which mode it is in.
+
 ## 1.0.111
 
 - **Disc covers.** A switch in Settings, next to Show disc number, shows each disc's own cover beside its header on albums with more than one disc, when the server has one. It is off by default, and an album whose server has no disc art keeps the album cover.
