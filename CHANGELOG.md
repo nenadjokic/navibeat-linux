@@ -3,6 +3,11 @@
 Every release attaches a fresh AppImage. Newest first. Each version's full note is on its
 [release page](../../releases).
 
+## 1.0.113
+
+- **MilkDrop presets with their own images.** A preset that draws texture images now brings them along on import, found beside the preset or in a textures folder up to three levels above it. A preset that still cannot play says why: its shaders did not compile, its equations use syntax the visualizer does not support, it needs a texture that was not found (named), or it is a MilkDrop 3 double preset.
+- **Genres:** a genre page now lists every album and every artist in the genre, however large it is.
+
 ## 1.0.112
 
 - **Shuffle All Playlists.** A button on the Playlists title row plays the songs of every playlist on the page in one shuffled queue, each song once.
