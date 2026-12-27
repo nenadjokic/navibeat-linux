@@ -3,6 +3,13 @@
 Every release attaches a fresh AppImage. Newest first. Each version's full note is on its
 [release page](../../releases).
 
+## 1.0.115
+
+- **Album page:** in a narrow window the title, the buttons and the details move under the cover, so nothing is squeezed.
+- **Release country:** a worldwide release says Worldwide and a European one says Europe, instead of XW and XE.
+- **The window stays smooth:** the check for a Rockbox player runs in the background, and memory cleanup runs beside it.
+- **Audio Path** says when the overlap between songs is off because the music plays on another device.
+
 ## 1.0.114
 
 - **Gapless playback.** A new switch in Settings > Playback, off by default. Songs with the same sample rate follow each other without silence when they play in their original quality. It starts with the next launch, and the visualizer does not run while it is on.
