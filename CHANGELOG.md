@@ -3,6 +3,27 @@
 Every release attaches a fresh AppImage. Newest first. Each version's full note is on its
 [release page](../../releases).
 
+## 1.0.114
+
+- **Gapless playback.** A new switch in Settings > Playback, off by default. Songs with the same sample rate follow each other without silence when they play in their original quality. It starts with the next launch, and the visualizer does not run while it is on.
+- **Up Next** says how many songs are ahead and, when every length is known, how much time is left. Every row shows the song's length.
+- **Radio and Start Instant Mix** keep playing like the artist or song they started from, and Up Next names it.
+- **Play includes Appears On.** With this switch on, Play and Shuffle on an artist also take the songs the artist appears on.
+- **Music pauses when the headphones it plays through go away.**
+- **Jukebox:** Up Next shows the server's own list, including songs other people added.
+- **Speakers:** every saved UPnP speaker has its own row in the output list, and a WiiM is found by its IP address alone.
+- **Music Assistant:** a live station can be handed to one of its players.
+- **Playlists:** select several and delete them at once. A playlist deleted on the server also leaves this computer, and its songs stay.
+- **Albums** load as one full list with a scroll bar. The album page has a thin bar with the album's name when you scroll, and More by the artist at the end.
+- **Offline search** finds downloaded artists and albums. The letter bar shows Cyrillic, Greek and other scripts.
+- **Downloads:** with the whole library downloaded, removing a playlist's download keeps its songs. Delete all downloads also stops transfers that are still running.
+- **Library Doctor** looks for artist images on TheAudioDB and Wikidata when Deezer has none, and a write finishes when you leave the review page.
+- **Lyrics:** Refresh Downloaded Lyrics in Library Sync, and background vocals in more files.
+- **Visualizer:** previous, next and the time are on the full window, overlapping lyric lines are shown together, and the song title fades after four seconds.
+- **Terminal client:** the TUI button opens it again, and it can show the real cover on Now Playing.
+- **Home:** remove an album or playlist from Continue listening with a right click. A new switch hides the Offline Mode button.
+- **FLAC** starts without a short silence at the front, and a streamed M4A plays to its end.
+
 ## 1.0.113
 
 - **MilkDrop presets with their own images.** A preset that draws texture images now brings them along on import, found beside the preset or in a textures folder up to three levels above it. A preset that still cannot play says why: its shaders did not compile, its equations use syntax the visualizer does not support, it needs a texture that was not found (named), or it is a MilkDrop 3 double preset.
