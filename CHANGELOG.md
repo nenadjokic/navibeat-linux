@@ -3,6 +3,11 @@
 Every release attaches a fresh AppImage. Newest first. Each version's full note is on its
 [release page](../../releases).
 
+## 1.0.116
+
+- **Sign in with your identity provider:** when your Navidrome server offers its own logins (SSO), they stand above the user name and password, on the first sign-in and on Add New Server. The page opens inside NaviBeat. Your custom headers and client certificate go to your own server only.
+- **Logs:** closing the window leaves a line in the log you prepare in Settings, Troubleshooting.
+
 ## 1.0.115
 
 - **Album page:** in a narrow window the title, the buttons and the details move under the cover, so nothing is squeezed.
