@@ -3,6 +3,15 @@
 Every release attaches a fresh AppImage. Newest first. Each version's full note is on its
 [release page](../../releases).
 
+## 1.0.117
+
+- **A playlist is remembered as that playlist:** start it from Home, Search, Play from Playlist, a tile in Downloads or the terminal client, and Continue on Home names the playlist and opens it. After a restart too.
+- **Continue on a playlist or album page** plays from the song you left off on, also when another queue is loaded.
+- **Shuffle and Continue:** a playlist you had on shuffle continues on shuffle after a restart. Turn shuffle off and that is remembered.
+- **Downloads follow your server address:** when you leave home, waiting downloads go on through your public address, and back again. A server that is silent on both addresses no longer moves NaviBeat to the public one.
+- **Cancel all and Remove are final:** nothing starts downloading again behind them, and starting NaviBeat without a network keeps your list of waiting downloads.
+- **Very large playlists:** when a server's answer is too big to read, NaviBeat says so instead of reporting a lost connection.
+
 ## 1.0.116
 
 - **Sign in with your identity provider:** when your Navidrome server offers its own logins (SSO), they stand above the user name and password, on the first sign-in and on Add New Server. The page opens inside NaviBeat. Your custom headers and client certificate go to your own server only.
