@@ -3,6 +3,15 @@
 Every release attaches a fresh AppImage. Newest first. Each version's full note is on its
 [release page](../../releases).
 
+## 1.0.118
+
+- **Now Playing remembers a closed panel:** close the lyrics or Up Next on the big Now Playing page and it opens without them next time.
+- **Converted songs arrive whole:** when a server ends a converted song too early, NaviBeat asks for it again instead of keeping half of it. For downloads, songs prepared ahead and songs sent to a Rockbox player.
+- **The visualizer's preset lock stays on** when you close the visualizer or restart NaviBeat, until you take it off.
+- **Covers come back after an outage:** a cover that could not load while the server was away is loaded once it answers again.
+- **Slow servers:** a playlist the server needs long to build opens, and a slow answer is no longer shown as a server that cannot be reached.
+- **Sharper covers:** a cover is always fetched at the size it is shown, and heavy animated covers keep moving.
+
 ## 1.0.117
 
 - **A playlist is remembered as that playlist:** start it from Home, Search, Play from Playlist, a tile in Downloads or the terminal client, and Continue on Home names the playlist and opens it. After a restart too.
