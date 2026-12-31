@@ -3,6 +3,13 @@
 Every release attaches a fresh AppImage. Newest first. Each version's full note is on its
 [release page](../../releases).
 
+## 1.0.119
+
+- **ReplayGain from everywhere:** a song started from a folder, from a mix of your play history or with Continue here now plays with its ReplayGain, as it does from its album.
+- **Custom headers take effect at once:** change or remove a custom header for your server and NaviBeat uses the new set right away, with no restart.
+- **A new address and its headers in one go:** change the server address and the headers together, and they are checked and saved together.
+- **Radio when the server is away:** stations loaded before are still listed. If there are none, the page says they could not be loaded and offers Try again.
+
 ## 1.0.118
 
 - **Now Playing remembers a closed panel:** close the lyrics or Up Next on the big Now Playing page and it opens without them next time.
