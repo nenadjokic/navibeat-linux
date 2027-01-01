@@ -3,6 +3,26 @@
 Every release attaches a fresh AppImage. Newest first. Each version's full note is on its
 [release page](../../releases).
 
+## 1.0.120
+
+- **Play on an album plays the album:** with "Click plays only that song" on, a click on a song still plays that song, and Play plays the whole album, playlist or favorites list.
+- **Animated covers from your music folder:** choose your library folder under Settings > Downloads & Storage and turn on "Animated covers from this folder". They play from there at any size, with no copy on disk.
+- **The cover in the bottom bar can open Now Playing:** a new switch under Settings > Appearance. Off, it opens the Mini Player as before.
+- **The current lyric line under the title:** turn on "Show current lyric line" under Settings > Playback.
+- **The Lyrics and Up Next column keeps your window's size:** the content makes room for it. The window grows only when the content would get too narrow.
+- **Songs without lyrics show the player alone:** the lyrics come back with the next song that has them.
+- **Add an album or an artist to a playlist** from its menu.
+- **Every album artist in a genre:** the Artists list of a genre or a tag names all of an album's artists.
+- **Covers stay current:** a stored cover is compared with your server after 7 days, so new artwork shows up by itself.
+- **"Fit non-square artwork" everywhere:** Home, Favorites, playlists and pinned covers show the whole picture too.
+- **Back returns to the album you opened**, not to the top of the list.
+- **New window buttons:** flat, as tall as the title strip, and right in the corner.
+- **Smart playlists from a newer version are kept** as they are, also when this version cannot read them.
+- **Less work on Home:** animations run only while something moves, so an idle window leaves the processor alone.
+- **NaviBeat in the volume mixer:** the sound settings of your desktop show its name and icon.
+- **Offline Mode says what it means:** pages that need the server read "Not available offline".
+- **Quitting is quick**, also with Connect and Send to on.
+
 ## 1.0.119
 
 - **ReplayGain from everywhere:** a song started from a folder, from a mix of your play history or with Continue here now plays with its ReplayGain, as it does from its album.
